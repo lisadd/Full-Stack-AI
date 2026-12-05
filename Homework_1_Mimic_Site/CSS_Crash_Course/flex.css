@@ -1,0 +1,22 @@
+/* Prior to Flexbox - Block layout (virtically based)- Inline Layout (horizontally based)- Positioned Layout and Table Layout */
+
+
+/* FLEXBOX - Agnostic Direction:
+
+Main Axis: Horizontal
+Cross Axis: Vertical
+
+
+*/
+
+
+
+/* body {
+    background-color: red;
+} */
+
+
+.flexbox-container {
+    border: 1px solid black;
+    background-color: green; 
+}

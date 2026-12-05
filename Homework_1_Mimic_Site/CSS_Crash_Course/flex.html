@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./flex.css">
+    <title>Flex Example</title>
+</head>
+<style>
+
+
+/* PARENT DIV (CONTAINER) - COLUMN DIRECTION:
+    
+    height: 95vh;
+    flex-wrap: wrap;
+    flex-direction: column; based on main-axis column 
+    flex-flow: column wrap; /* combo of flex-wrap and flex-direction 
+    justify-content: space-around; /*vertical content 
+    align-items: center; /*horizontal content - cross-axis*/
+
+
+
+    /* ROW DIRECTION:
+    
+    justify-content: space-evenly;
+    align-items: center; /* aligns divs to each other 
+    align-content: space-between;  /* aligns to the full webpage , center, flex-end, flex-start, space-around, space-between
+    height: 95vh; */
+
+
+    /*** FLEX-DIRECTION: column, column-reverse; */
+
+    /*** JUSTIFY-CONTENT (MAIN AXIS- (dependent upon flex direction)): baseline, center, end, space-between, space-evenly, space-around, first baseline, flex-end, flex-start, inherit, initial, last baseline, left, right, safe *
+    
+    row:
+        - main axis (horizontal)
+        - cross axis (vertical)
+
+    column:
+        - main axis (vertical)
+        - cross axis (horizontal) */
+
+
+    /**** ALIGN-ITEMS (CROSS AXIS - dependent upon flex direction) - baseline, center, flex-end, flex-start, inherit, initial, stretch, unset */
+
+
+    /*** FLEX-WRAP  ***/
+
+    /*** ALIGN-CONTENT: baseline, center, end, normal, safe, flex-end, flex-start, inherit, initial, space-around, space-between, stretch, unset ***/
+
+
+
+.flexbox-container  {
+    display: flex; /* defaults row */
+    height: 95vh;
+}
+
+
+/* INNER DIV - SubParent - Justifies INNER CONTENT:
+    display: flex;
+    justify-content: center;
+    align-items: center;
+*/
+
+.flexbox-item {
+    background-color: #ff652f;
+    border: 3px solid #272727;
+    color: #fff;
+    font-size: 2em;
+    padding: 20px;
+    margin: 10px;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    /* flex-basis: 25%; starting point of width */
+}
+
+/* DIVS or CHILD ITEMS:
+    
+    FLEX (on divs)  - child items:
+        width: 15%;
+        flex-grow
+        flex-shrink
+        = flex (flex-grow, flex shrink, width)
+
+
+    ALIGN SELF (on divs)  - child items:
+        align-self: center, flex-end, flex-start
+    
+    */
+
+
+.item-1 {
+    min-height: 50px;
+    flex: 1 1 15%;
+    /* align-self: center;  */
+    order: 2;
+    /* flex-grow: 1;
+    flex-shrink: 1; */
+}
+
+.item-2 {
+    min-height: 100px;
+    flex: 1 1 25%; 
+    /* align-self: flex-end; */
+    order: 1;
+    /* flex-grow: 4;
+    flex-shrink: 4; */
+}
+
+.item-3 {
+    min-height: 250px;
+    flex: 5 5 25%; 
+    /* align-self: flex-start; */
+    order: 3;
+    /* flex-grow: 1;
+    flex-shrink: 1; */
+}
+
+</style>
+<body>
+    <div class="flexbox-container">
+        <div class="flexbox-item item-1">Main Content </div>
+        <div class="flexbox-item item-2">Left Aside </div>
+        <div class="flexbox-item item-3">Right Aside </div>
+
+    </div>
+    
+    
+</body>
+</html>
