@@ -49,6 +49,24 @@ body {
 }
 
 
+/* Reset default browser button styles & add interactive feel */
+.cal button {
+    appearance: none; /* **** NOTE: Strips away default button appearance and allow my styling **** */
+    padding: 0;
+    font: inherit;
+    cursor: pointer;
+    user-select: none;
+    transition: transform 0.05s ease, filter 0.1s ease;
+}
+
+.cal button:hover {
+    filter: brightness(1.1);
+}
+
+.cal button:active {
+    transform: translateY(2px);
+}
+
 
 .row-1 {
     gap: 20px;
