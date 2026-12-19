@@ -1,0 +1,56 @@
+body {
+  /* Background-Image Styling Full Screen */
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.5)),
+    url("./assets/trainstation.jpeg");
+  background-repeat: no-repeat;
+  background-position: center; /* Keeps the focal point centered when cropped */
+
+  /* Choose ONE of the options below: */
+  background-size: cover; /* 100%, Fills box completely, crops edges, no distortion */
+  background-size: contain; /* Shows 100% of image, leaves empty gaps, no distortion */
+  background-size: 100% 100%; /* Shows 100% of image, stretches/distorts image */
+  min-height: 100vh;
+
+  /* Font */
+  font-family:
+    "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-weight: bold;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 50px;
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+button {
+  border: none;
+  padding-top: 10px 0px 10px 0px;
+  color: white;
+  font-size: bold;
+  height: 30px;
+  width: 200px;
+  margin-bottom: 5px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+#increment-btn {
+  background-color: green;
+}
+
+#decrement-btn {
+  background-color: darkred;
+}
+
+#save-btn {
+  background-color: gray;
+}
