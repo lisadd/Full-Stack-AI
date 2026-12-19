@@ -8,7 +8,6 @@
     <title>Project 3 - Calculator</title>
 </head>
 <body>
-
     <!-- Color Scheme - https://visme.co/blog/website-color-schemes/ 23. Blue and Refreshing -->
 
     <!-- Box-Shadow - https://copy-paste-css.com/box-shadows ; https://getcssscan.com/css-box-shadow-examples -->
@@ -19,39 +18,40 @@
     <div class="outer-calculator">
         <div id="cal-screen">0</div>
         <div class="cal">
-            <button type="button" class="row-1" aria-label="Backspace">⬅️</button>
-            <button class="row-1">+/-</button>
-            <button class="row-1">%</button>
-            <button class="row-1 alt-color">÷</button>
+            <button id="operatorBack" type="button" class="row-1" aria-label="Backspace">AC</button>
+            <!-- ⬅️ -->
+            <button id="operatorPosNeg" class="row-1  operator">+/-</button>
+            <button id="operatorPerc" class="row-1  operator">%</button>
+            <button id="operatorDivide" class="row-1  operator  alt-color">÷</button>
         </div>
         <div class="cal">
-            <button class="row-2">7</button>
-            <button class="row-2">8</button>
-            <button class="row-2">9</button>
-            <button class="row-2 alt-color">x</button>
+            <button id="seven" class="row-2 math">7</button>
+            <button id="eight" class="row-2 math">8</button>
+            <button id="nine" class="row-2 math">9</button>
+            <button id="operator1"class="row-2  operatoralt-color">x</button>
         </div>
         <div class="cal">
-            <button class="row-3">4</button>
-            <button class="row-3">5</button>
-            <button class="row-3">6</button>
-            <button class="row-3 alt-color">−</button>
+            <button id="four" class="row-3 math">4</button>
+            <button id="five" class="row-3 math">5</button>
+            <button id="six" class="row-3 math">6</button>
+            <button id="operatorSub" class="row-3  operatoralt-color">-</button>
         </div>
         <div class="cal">
-            <button class="row-4">1</button>
-            <button class="row-4">2</button>
-            <button class="row-4">3</button>
-            <button class="row-4 alt-color">+</button>
+            <button id="one" class="row-4 math">1</button>
+            <button id="two" class="row-4 math">2</button>
+            <button id="three" class="row-4 math">3</button>
+            <button id="operatorAdd" class="row-4  operatoralt-color">+</button>
         </div>
         <div class="cal">
             <button class="row-5">🧮</button>
-            <button class="row-5">0</button>
-            <button class="row-5">.</button>
-            <button class="row-5 alt-color">=</button>
+            <button id="zero" class="row-5 math">0</button>
+            <button id="dot" class="row-5 operator">.</button>
+            <button id="operatorEqual" class="row-5  operatoralt-color">=</button>
         </div>
 
 
     </div>
     
-    <style src="./h3.js"></style>
+    <script src="./h3.js"></script>
 </body>
 </html>
