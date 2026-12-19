@@ -1,5 +1,6 @@
 body {
-    background-color: #aaabb8;
+    /* background-color: #aaabb8; */
+    background: linear-gradient(#464866, #aaabb8);
     margin: 0;
     min-height: 100vh;
     display: flex;
