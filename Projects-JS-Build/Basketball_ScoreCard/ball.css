@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 20px 0px;
+    margin: 0;
+    text-align: center;
+    background-image:   linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.8)), url(./assets/gym.jpeg);
+    background-repeat: no-repeat;
+    background-position: center; /* Keeps the focal point centered when cropped */
+
+    /* Choose ONE of the options below: */
+    background-size: cover; /* 100%, Fills box completely, crops edges, no distortion */
+    background-size: contain; /* Shows 100% of image, leaves empty gaps, no distortion */
+    background-size: 100% 100%; /* Shows 100% of image, stretches/distorts image */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+
+}
+
+.b-title {
+    text-align: center;
+    font-size: 50px;
+    margin-bottom: 0px;
+}
+
+.outer-scorecard {
+    border: 6px solid white;
+    width: 600px;
+    min-height: 50vh;
+    margin-top: 60px;
+    background-color: #6C8480;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: space-evenly;
+
+}
+
+.home-team-outer {
+    border: 1px solid #6C8480;
+    width: 50%;
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+
+}
+
+.guest-team-outer {
+    border: 1px solid #6C8480;
+    width: 50%;
+    min-height: 50vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+}
+
+
+#home {
+    color: white;
+}
+
+#guest {
+    color: white;
+}
+
+#score-home {
+    border: 2px solid black;
+    height: 60%;
+    width: 75%;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:  #E4A499;
+    font-size: 125px;
+    font-weight: bold;
+    background-color: black;
+}
+
+#score-guest {
+    border: 2px solid black; 
+    height: 60%;
+    width: 75%;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:  #E4A499;
+    font-size: 125px;
+    font-weight: bold;
+    background-color: black;
+}
+
+#hTwo {
+    margin: 0 10px 0 10px;
+}
+
+#gTwo {
+    margin: 0 10px 0 10px;
+}
