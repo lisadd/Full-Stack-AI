@@ -18,34 +18,34 @@
     <div class="outer-calculator">
         <div id="cal-screen">0</div>
         <div class="cal">
-            <button id="operatorBack" type="button" class="row-1" aria-label="Backspace">AC</button>
-            <!-- ⬅️ -->
-            <button id="operatorPosNeg" class="row-1  operator">+/-</button>
-            <button id="operatorPerc" class="row-1  operator">%</button>
-            <button id="operatorDivide" class="row-1  operator  alt-color">÷</button>
+            <button id="operatorBack" type="button" class="row-1 data-del" aria-label="Backspace">AC</button>
+            <!-- ⬅️ "data-del", onclick.replace() and then delete numbers, when no numbers -> return to 0 and AC ; NOTE: may need to remove attribute via conditional -->
+            <button id="operatorPosNeg" class="row-1  data-operator">+/-</button>
+            <button id="operatorPerc" class="row-1  data-operator">%</button>
+            <button id="operatorDivide" class="row-1 data-operator  alt-color">÷</button>
         </div>
         <div class="cal">
             <button id="seven" class="row-2 math">7</button>
             <button id="eight" class="row-2 math">8</button>
             <button id="nine" class="row-2 math">9</button>
-            <button id="operator1"class="row-2  operatoralt-color">x</button>
+            <button id="operatorMul" class="row-2 data-operator operatoralt-color">x</button>
         </div>
         <div class="cal">
             <button id="four" class="row-3 math">4</button>
             <button id="five" class="row-3 math">5</button>
             <button id="six" class="row-3 math">6</button>
-            <button id="operatorSub" class="row-3  operatoralt-color">-</button>
+            <button id="operatorSub" class="row-3 data-operator operatoralt-color">-</button>
         </div>
         <div class="cal">
             <button id="one" class="row-4 math">1</button>
             <button id="two" class="row-4 math">2</button>
             <button id="three" class="row-4 math">3</button>
-            <button id="operatorAdd" class="row-4  operatoralt-color">+</button>
+            <button id="operatorAdd" class="row-4 data-operator operatoralt-color">+</button>
         </div>
         <div class="cal">
             <button class="row-5">🧮</button>
             <button id="zero" class="row-5 math">0</button>
-            <button id="dot" class="row-5 operator">.</button>
+            <button id="decimal" class="row-5 math">.</button> <!-- "math" but only,one dot allowed-->
             <button id="operatorEqual" class="row-5  operatoralt-color">=</button>
         </div>
 
