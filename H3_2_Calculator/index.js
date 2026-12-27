@@ -1,6 +1,6 @@
-let firstNumber
-let operation
-let lastNumber
+let firstNumber = '';
+let operation = '';
+let lastNumber = '';
 
 // DOM VARIABLES
 const elDisplay = document.getElementById('display')
@@ -17,25 +17,36 @@ const screen = elDisplay.innerText
 console.log(screen)
 
 
-// Numbers  - Class - ".numbers":
-elNumber.forEach((number, index) => {
-    console.log(index + " : " + number)
-    number.addEventListener('click', () => {
-        // console.log(number.innerText)
-        elDisplay.innerText = number.innerText
+// Numbers - Class - ".numbers"
+elNumber.forEach((number) => {
+  // console.log(index + " : " + number)
+  number.addEventListener("click", () => {
+    // console.log(number.innerText)
+    // elDisplay.innerText = firstNumber.innerText
+    if (operation === '') {
+      firstNumber += number.innerText;
+      elDisplay.innerText = firstNumber;
+    } 
+    else if (operation !== '') {
+      lastNumber += number.innerText;
+      elDisplay.innerText = lastNumber;
+    }
+  });
+});
 
-    })
-})
 
-
-// Operators - Class - ".operators":
-elOperator.forEach((operator, index) => {
-    console.log(index + " : " + operator)
-    operator.addEventListener('click', () => {
-        // console.log(operator.innerText)
-        elDisplay.innerText = operator.innerText
-    })
-})
+// Operators - Class - ".operators"
+elOperator.forEach((operator) => {
+  // console.log(index + " : " + operator)
+  operator.addEventListener("click", () => {
+    // console.log(operator.innerText)
+    // elDisplay.innerText = operator.innerText
+    // if (firstNumber !== '' && operation === null) {
+    operation = operator.innerText;
+    elDisplay.innerText = operation;
+    // }
+  });
+});
 
 
 // Equal Sign- ID - "equals":
@@ -44,8 +55,13 @@ console.log(equal)
     
 
 // Clear (AC) - ID - "clear":
-const ac = elClear.textContent
-console.log(ac)
+// const ac = elClear.textContent
+// console.log(ac)
 
-
+elClear.addEventListener('click', () => {
+  const firstNumber = '';
+  let operation;
+  const lastNumber = '';
+  elDisplay.innerText = 0;
+})
 

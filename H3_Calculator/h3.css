@@ -61,7 +61,7 @@ body {
 }
 
 .cal button:hover {
-    filter: brightness(1.1);
+    filter: brightness(1.4);
 }
 
 .cal button:active {
